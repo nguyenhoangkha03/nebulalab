@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nebulalab.dev/sitemap.xml
+Sitemap: https://nebulalab.vercel.app/sitemap.xml
