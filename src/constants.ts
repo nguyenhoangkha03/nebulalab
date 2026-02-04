@@ -85,7 +85,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
         id: "4",
         name: "team.member.4.name",
         role: "team.member.4.role",
-        avatarUrl: "https://picsum.photos/300/300?random=4",
+        avatarUrl: "/images/team/leminhkhang.jpg",
         bio: "team.member.4.bio",
         skills: ["team.member.4.skill1", "team.member.4.skill2", "team.member.4.skill3", "team.member.4.skill4", "team.member.4.skill5", "team.member.4.skill6", "team.member.4.skill7", "team.member.4.skill8", "team.member.4.skill9", "team.member.4.skill10"],
         socials: { facebook: "#", linkedin: "#", github: "#" },
