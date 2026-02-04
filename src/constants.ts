@@ -88,7 +88,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
         avatarUrl: "/images/team/leminhkhang.jpg",
         bio: "team.member.4.bio",
         skills: ["team.member.4.skill1", "team.member.4.skill2", "team.member.4.skill3", "team.member.4.skill4", "team.member.4.skill5", "team.member.4.skill6", "team.member.4.skill7", "team.member.4.skill8", "team.member.4.skill9", "team.member.4.skill10"],
-        socials: { facebook: "#", linkedin: "#", github: "#" },
+        socials: { facebook: "https://www.facebook.com/le.minh.khang.71333/", linkedin: "https://www.linkedin.com/in/le-minh-khang-a898b4353/", github: "https://github.com/LeeMinhKangg" },
     },
     {
         id: "5",
