@@ -42,6 +42,7 @@ const About: React.FC = () => {
       <SEO 
         title={t('nav.about')} 
         description={t('about.hero.description') + " " + t('about.hero.highlight')} 
+        keywords={t('seo.keywords')}
       />
       {/* Hero Section */}
       <section className="relative py-20 overflow-hidden">

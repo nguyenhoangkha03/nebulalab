@@ -132,8 +132,12 @@ const Navbar: React.FC = () => {
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
     window.addEventListener('scroll', handleScroll);
+    
+    // Update HTML lang attribute
+    document.documentElement.lang = language;
+    
     return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+  }, [language]);
 
   useEffect(() => setIsOpen(false), [pathname]);
 

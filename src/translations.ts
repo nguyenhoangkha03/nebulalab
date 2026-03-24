@@ -14,6 +14,7 @@ export const translations = {
         "home.hero.title2": "CÔNG NGHỆ TƯƠNG LAI",
         "home.hero.description":
             "Chúng tôi là NebulaLab. Một đội ngũ công nghệ tạo ra các giải pháp đột phá trên mọi nền tảng - từ web, mobile, desktop đến AI và game.",
+        "seo.keywords": "NebulaLab, công nghệ, sáng tạo, web app, mobile app, AI, game development, đa nền tảng, công nghệ tương lai",
         "home.hero.cta1": "Bắt đầu hành trình",
         "home.hero.cta2": "Xem nhật ký nhiệm vụ",
         "home.hero.scroll": "Cuộn để khám phá",
@@ -310,6 +311,7 @@ export const translations = {
         "home.hero.title2": "FUTURE TECHNOLOGY",
         "home.hero.description":
             "We are NebulaLab. A technology team creating breakthrough solutions across all platforms - from web, mobile, desktop to AI and games.",
+        "seo.keywords": "NebulaLab, technology, innovation, web app, mobile app, AI, game development, multi-platform, future technology",
         "home.hero.cta1": "Start Your Journey",
         "home.hero.cta2": "View Mission Log",
         "home.hero.scroll": "Scroll to Explore",

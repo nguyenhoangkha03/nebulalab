@@ -7,6 +7,7 @@ interface SEOProps {
     canonical?: string;
     type?: string;
     image?: string;
+    keywords?: string;
 }
 
 const SEO: React.FC<SEOProps> = ({ 
@@ -14,7 +15,8 @@ const SEO: React.FC<SEOProps> = ({
     description = "NebulaLab - Creating Future Technology. A technology team creating breakthrough solutions across all platforms - from web, mobile, desktop to AI and games.",
     canonical,
     type = 'website',
-    image = '/images/logo/logo-fav.png'
+    image = '/images/logo/logo-fav.png',
+    keywords
 }) => {
     const siteTitle = "NebulaLab";
     const fullTitle = title === siteTitle ? siteTitle : `${title} | ${siteTitle}`;
@@ -26,6 +28,8 @@ const SEO: React.FC<SEOProps> = ({
             {/* Standard metadata tags */}
             <title>{fullTitle}</title>
             <meta name="description" content={description} />
+            <meta name="robots" content="index, follow" />
+            {keywords && <meta name="keywords" content={keywords} />}
             <link rel="canonical" href={canonicalUrl} />
 
             {/* Open Graph tags */}

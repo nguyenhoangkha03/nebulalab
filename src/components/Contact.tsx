@@ -68,6 +68,7 @@ export default function Contact() {
             <SEO 
                 title={t('nav.contact')} 
                 description={t('contact.description')} 
+                keywords={t('seo.keywords')}
             />
             <div className="container mx-auto px-6 mb-20">
                 <div className="grid lg:grid-cols-2 gap-16 items-start">
