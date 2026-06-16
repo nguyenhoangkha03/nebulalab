@@ -106,7 +106,7 @@ export default function Contact() {
                                             {t("contact.email")}
                                         </p>
                                         <p className="text-lg font-bold">
-                                            nebulalab.dev@gmail.com
+                                            nebutak.dev@gmail.com
                                         </p>
                                     </div>
                                 </GlassCard>

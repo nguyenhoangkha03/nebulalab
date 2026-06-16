@@ -21,7 +21,7 @@ const TeamCard: React.FC<{ member: typeof TEAM_MEMBERS[0]; index: number }> = ({
           <div className="absolute inset-0 bg-gradient-to-br from-nebula to-cosmic rounded-full blur opacity-50 group-hover:opacity-100 transition-opacity duration-500"></div>
           <img 
             src={member.avatarUrl} 
-            alt={member.name}
+            alt={t(member.name as any)}
             className="relative w-full h-full object-cover rounded-full border-2 border-white/20 group-hover:scale-105 transition-transform duration-500"
             loading="lazy"
           />

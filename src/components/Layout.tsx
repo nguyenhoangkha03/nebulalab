@@ -150,7 +150,7 @@ const Navbar: React.FC = () => {
       <div className="container mx-auto px-6 flex justify-between items-center">
         <NavLink to="/" className="flex items-center gap-2 group">
           <Rocket className="text-nebula w-8 h-8 group-hover:rotate-45 transition-transform duration-300" />
-          <span className="font-display font-bold text-2xl tracking-wider text-white">NEBULA<span className="text-nebula">LAB</span></span>
+          <span className="font-display font-bold text-2xl tracking-wider text-white">NEBUTA<span className="text-nebula">K</span></span>
         </NavLink>
 
         {/* Desktop Menu */}
@@ -251,7 +251,7 @@ const Footer: React.FC = () => {
           <div className="col-span-1 md:col-span-1">
             <div className="flex items-center gap-2 mb-6">
               <Rocket className="text-nebula w-6 h-6" />
-              <span className="font-display font-bold text-xl text-white">NEBULA<span className="text-nebula">LAB</span></span>
+              <span className="font-display font-bold text-xl text-white">NEBUTA<span className="text-nebula">K</span></span>
             </div>
             <p className="text-gray-400 mb-6 leading-relaxed">
               {t('footer.tagline')}

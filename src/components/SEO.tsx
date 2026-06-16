@@ -12,13 +12,13 @@ interface SEOProps {
 
 const SEO: React.FC<SEOProps> = ({ 
     title, 
-    description = "NebulaLab - Creating Future Technology. A technology team creating breakthrough solutions across all platforms - from web, mobile, desktop to AI and games.",
+    description = "NebutaK - Creating Future Technology. A technology team creating breakthrough solutions across all platforms - from web, mobile, desktop to AI and games.",
     canonical,
     type = 'website',
     image = '/images/logo/logo-fav.png',
     keywords
 }) => {
-    const siteTitle = "NebulaLab";
+    const siteTitle = "NebutaK";
     const fullTitle = title === siteTitle ? siteTitle : `${title} | ${siteTitle}`;
     const url = typeof window !== 'undefined' ? window.location.href : '';
     const canonicalUrl = canonical || url;

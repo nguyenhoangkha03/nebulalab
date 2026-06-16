@@ -13,8 +13,8 @@ export const translations = {
         "home.hero.title1": "SÁNG TẠO",
         "home.hero.title2": "CÔNG NGHỆ TƯƠNG LAI",
         "home.hero.description":
-            "Chúng tôi là NebulaLab. Một đội ngũ công nghệ tạo ra các giải pháp đột phá trên mọi nền tảng - từ web, mobile, desktop đến AI và game.",
-        "seo.keywords": "NebulaLab, công nghệ, sáng tạo, web app, mobile app, AI, game development, đa nền tảng, công nghệ tương lai",
+            "Chúng tôi là NebutaK. Một đội ngũ công nghệ tạo ra các giải pháp đột phá trên mọi nền tảng - từ web, mobile, desktop đến AI và game.",
+        "seo.keywords": "NebutaK, công nghệ, sáng tạo, web app, mobile app, AI, game development, đa nền tảng, công nghệ tương lai",
         "home.hero.cta1": "Bắt đầu hành trình",
         "home.hero.cta2": "Xem nhật ký nhiệm vụ",
         "home.hero.scroll": "Cuộn để khám phá",
@@ -27,7 +27,7 @@ export const translations = {
 
         // Home - About Section
         "home.about.title": "Sứ mệnh của chúng tôi",
-        "home.about.subtitle": "NebulaLab là gì?",
+        "home.about.subtitle": "NebutaK là gì?",
         "home.about.innovation.title": "Đổi mới",
         "home.about.innovation.desc":
             "Luôn tiên phong áp dụng công nghệ mới nhất vào sản phẩm.",
@@ -70,7 +70,7 @@ export const translations = {
         // Home - Why Choose Us
         "home.why.title": "Tại sao chọn chúng tôi",
         "home.why.subtitle":
-            "Những lý do khiến NebulaLab trở thành đối tác lý tưởng",
+            "Những lý do khiến NebutaK trở thành đối tác lý tưởng",
         "home.why.crossplatform.title": "Đa nền tảng",
         "home.why.crossplatform.desc":
             "Một team, mọi nền tảng - từ web đến mobile, desktop, AI và game.",
@@ -91,7 +91,7 @@ export const translations = {
         "home.cta.button": "Bắt đầu ngay",
 
         // About Page
-        "about.hero.title": "Giới thiệu NebulaLab",
+        "about.hero.title": "Giới thiệu NebutaK",
         "about.hero.description":
             "Chúng tôi là đội ngũ các nhà phát triển, thiết kế và đổi mới đam mê với sứ mệnh tạo ra",
         "about.hero.highlight":
@@ -106,7 +106,7 @@ export const translations = {
         // About - Mission
         "about.mission.title": "Sứ mệnh của chúng tôi",
         "about.mission.p1":
-            "Tại NebulaLab, chúng tôi tin rằng công nghệ không có giới hạn. Sứ mệnh của chúng tôi là khai thác sức mạnh của các nền tảng - từ web, mobile, desktop đến AI và game - để xây dựng các giải pháp không chỉ đáp ứng nhu cầu hiện tại mà còn định hình tương lai.",
+            "Tại NebutaK, chúng tôi tin rằng công nghệ không có giới hạn. Sứ mệnh của chúng tôi là khai thác sức mạnh của các nền tảng - từ web, mobile, desktop đến AI và game - để xây dựng các giải pháp không chỉ đáp ứng nhu cầu hiện tại mà còn định hình tương lai.",
         "about.mission.p2":
             "Chúng tôi kết hợp chuyên môn đa nền tảng với thiết kế xuất sắc để mang lại trải nghiệm vượt mong đợi và tạo ra giá trị thực sự cho khách hàng.",
         "about.mission.tagline": "Đa nền tảng, Một tầm nhìn",
@@ -292,7 +292,7 @@ export const translations = {
         "footer.newsletter": "Bản tin",
         "footer.newsletter.description": "Đăng ký nhận cập nhật vũ trụ.",
         "footer.newsletter.placeholder": "Địa chỉ email",
-        "footer.copyright": "© 2026 NebulaLab. Được tạo với 💜 trong Vũ trụ.",
+        "footer.copyright": "© 2026 NebutaK. Được tạo với 💜 trong Vũ trụ.",
         "footer.privacy": "Chính sách bảo mật",
         "footer.terms": "Điều khoản dịch vụ",
     },
@@ -310,8 +310,8 @@ export const translations = {
         "home.hero.title1": "CREATING",
         "home.hero.title2": "FUTURE TECHNOLOGY",
         "home.hero.description":
-            "We are NebulaLab. A technology team creating breakthrough solutions across all platforms - from web, mobile, desktop to AI and games.",
-        "seo.keywords": "NebulaLab, technology, innovation, web app, mobile app, AI, game development, multi-platform, future technology",
+            "We are NebutaK. A technology team creating breakthrough solutions across all platforms - from web, mobile, desktop to AI and games.",
+        "seo.keywords": "NebutaK, technology, innovation, web app, mobile app, AI, game development, multi-platform, future technology",
         "home.hero.cta1": "Start Your Journey",
         "home.hero.cta2": "View Mission Log",
         "home.hero.scroll": "Scroll to Explore",
@@ -324,7 +324,7 @@ export const translations = {
 
         // Home - About Section
         "home.about.title": "Our Mission",
-        "home.about.subtitle": "What is NebulaLab?",
+        "home.about.subtitle": "What is NebutaK?",
         "home.about.innovation.title": "Innovation",
         "home.about.innovation.desc":
             "Always pioneering the application of the latest technologies into products.",
@@ -366,7 +366,7 @@ export const translations = {
 
         // Home - Why Choose Us
         "home.why.title": "Why Choose Us",
-        "home.why.subtitle": "Reasons that make NebulaLab your ideal partner",
+        "home.why.subtitle": "Reasons that make NebutaK your ideal partner",
         "home.why.crossplatform.title": "Cross-Platform",
         "home.why.crossplatform.desc":
             "One team, all platforms - from web to mobile, desktop, AI and games.",
@@ -387,7 +387,7 @@ export const translations = {
         "home.cta.button": "Get Started Now",
 
         // About Page
-        "about.hero.title": "About NebulaLab",
+        "about.hero.title": "About NebutaK",
         "about.hero.description":
             "We're a team of passionate developers, designers, and innovators on a mission to create",
         "about.hero.highlight":
@@ -402,7 +402,7 @@ export const translations = {
         // About - Mission
         "about.mission.title": "Our Mission",
         "about.mission.p1":
-            "At NebulaLab, we believe technology has no limits. Our mission is to harness the power of platforms - from web, mobile, desktop to AI and games - to build solutions that not only meet current needs but shape the future.",
+            "At NebutaK, we believe technology has no limits. Our mission is to harness the power of platforms - from web, mobile, desktop to AI and games - to build solutions that not only meet current needs but shape the future.",
         "about.mission.p2":
             "We combine cross-platform expertise with exceptional design to deliver experiences that exceed expectations and create real value for our clients.",
         "about.mission.tagline": "Multi-Platform, One Vision",
@@ -587,7 +587,7 @@ export const translations = {
         "footer.newsletter": "Newsletter",
         "footer.newsletter.description": "Subscribe for cosmic updates.",
         "footer.newsletter.placeholder": "Email address",
-        "footer.copyright": "© 2026 NebulaLab. Made with 💜 in the Cosmos.",
+        "footer.copyright": "© 2026 NebutaK. Made with 💜 in the Cosmos.",
         "footer.privacy": "Privacy Policy",
         "footer.terms": "Terms of Service",
     },
