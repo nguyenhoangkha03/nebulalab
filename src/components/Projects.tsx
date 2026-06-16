@@ -100,26 +100,17 @@ const Projects: React.FC = () => {
   const { t } = useLanguage();
 
   const CATEGORIES = [
-    t('projects.filter.all'),
-    t('projects.filter.web'),
-    t('projects.filter.mobile'),
-    t('projects.filter.uiux'),
-    t('projects.filter.backend'),
-    t('projects.filter.fullstack'),
+    { key: 'All', label: t('projects.filter.all') },
+    { key: 'Web', label: t('projects.filter.web') },
+    { key: 'Mobile', label: t('projects.filter.mobile') },
+    { key: 'UI/UX', label: t('projects.filter.uiux') },
+    { key: 'Backend', label: t('projects.filter.backend') },
+    { key: 'Full-Stack', label: t('projects.filter.fullstack') },
   ];
 
-  const categoryMap: Record<string, string> = {
-    [t('projects.filter.all')]: 'All',
-    [t('projects.filter.web')]: 'Web',
-    [t('projects.filter.mobile')]: 'Mobile',
-    [t('projects.filter.uiux')]: 'UI/UX',
-    [t('projects.filter.backend')]: 'Backend',
-    [t('projects.filter.fullstack')]: 'Full-Stack',
-  };
-
-  const filteredProjects = filter === t('projects.filter.all')
+  const filteredProjects = filter === 'All'
     ? PROJECTS 
-    : PROJECTS.filter(p => p.category === categoryMap[filter]);
+    : PROJECTS.filter(p => p.category === filter);
 
   return (
     <div className="pt-10">
@@ -156,15 +147,15 @@ const Projects: React.FC = () => {
         <div className="flex flex-wrap justify-center gap-2 mb-12">
           {CATEGORIES.map(cat => (
             <button
-              key={cat}
-              onClick={() => setFilter(cat)}
+              key={cat.key}
+              onClick={() => setFilter(cat.key)}
               className={`px-6 py-2 rounded-full text-sm font-medium transition-all duration-300 ${
-                filter === cat 
-                  ? 'bg-nebula text-white shadow-[0_0_15px_rgba(124,58,237,0.5)]' 
+                filter === cat.key 
+                  ? 'bg-nebula text-white shadow-[0_0_15px_rgba(249,115,22,0.5)]' 
                   : 'bg-white/5 text-gray-400 hover:bg-white/10 hover:text-white'
               }`}
             >
-              {cat}
+              {cat.label}
             </button>
           ))}
         </div>
@@ -189,14 +180,18 @@ const Projects: React.FC = () => {
                   className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" 
                   loading="lazy"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-deepSpace via-deepSpace/50 to-transparent opacity-60 group-hover:opacity-90 transition-opacity duration-300" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#070a1e] via-[#070a1e]/40 to-transparent opacity-70 group-hover:opacity-85 transition-opacity duration-300" />
                 
-                <div className="absolute bottom-0 left-0 p-6 w-full transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                {/* Tech Scanlines and Glowing Border */}
+                <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:100%_8px] pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <div className="absolute inset-0 border border-white/10 group-hover:border-cosmic/50 rounded-xl transition-colors duration-500 pointer-events-none z-20" />
+
+                <div className="absolute bottom-0 left-0 p-6 w-full transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300 z-10">
                   <div className="text-cosmic text-xs font-bold uppercase tracking-wider mb-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">
                     {project.category}
                   </div>
                   <h3 className="text-2xl font-display font-bold text-white mb-2">{project.title}</h3>
-                  <div className="h-0.5 w-0 group-hover:w-full bg-nebula transition-all duration-500" />
+                  <div className="h-[2px] w-0 group-hover:w-full bg-gradient-to-r from-cosmic to-nebula transition-all duration-500" />
                 </div>
               </motion.div>
             ))}

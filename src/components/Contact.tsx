@@ -187,46 +187,46 @@ export default function Contact() {
                                 >
                                     <div className="grid grid-cols-2 gap-6">
                                         <div className="space-y-2">
-                                            <label className="text-sm text-gray-400">
-                                                {t("contact.form.firstName")}
+                                            <label className="text-xs font-mono font-bold text-cosmic/70 block uppercase tracking-wider">
+                                                // {t("contact.form.firstName")}
                                             </label>
                                             <input
                                                 required
                                                 type="text"
-                                                className="w-full bg-deepSpace/50 border border-white/10 rounded-lg p-3 focus:border-nebula focus:outline-none focus:ring-1 focus:ring-nebula transition-all"
+                                                className="w-full bg-deepSpace/80 border border-white/10 rounded-lg p-3 text-white focus:border-cosmic focus:outline-none focus:ring-1 focus:ring-cosmic transition-all duration-300 placeholder:text-gray-600"
                                                 placeholder="John"
                                             />
                                         </div>
                                         <div className="space-y-2">
-                                            <label className="text-sm text-gray-400">
-                                                {t("contact.form.lastName")}
+                                            <label className="text-xs font-mono font-bold text-cosmic/70 block uppercase tracking-wider">
+                                                // {t("contact.form.lastName")}
                                             </label>
                                             <input
                                                 required
                                                 type="text"
-                                                className="w-full bg-deepSpace/50 border border-white/10 rounded-lg p-3 focus:border-nebula focus:outline-none focus:ring-1 focus:ring-nebula transition-all"
+                                                className="w-full bg-deepSpace/80 border border-white/10 rounded-lg p-3 text-white focus:border-cosmic focus:outline-none focus:ring-1 focus:ring-cosmic transition-all duration-300 placeholder:text-gray-600"
                                                 placeholder="Doe"
                                             />
                                         </div>
                                     </div>
 
                                     <div className="space-y-2">
-                                        <label className="text-sm text-gray-400">
-                                            {t("contact.form.email")}
+                                        <label className="text-xs font-mono font-bold text-cosmic/70 block uppercase tracking-wider">
+                                            // {t("contact.form.email")}
                                         </label>
                                         <input
                                             required
                                             type="email"
-                                            className="w-full bg-deepSpace/50 border border-white/10 rounded-lg p-3 focus:border-nebula focus:outline-none focus:ring-1 focus:ring-nebula transition-all"
+                                            className="w-full bg-deepSpace/80 border border-white/10 rounded-lg p-3 text-white focus:border-cosmic focus:outline-none focus:ring-1 focus:ring-cosmic transition-all duration-300 placeholder:text-gray-600"
                                             placeholder="john@example.com"
                                         />
                                     </div>
 
                                     <div className="space-y-2">
-                                        <label className="text-sm text-gray-400">
-                                            {t("contact.form.projectType")}
+                                        <label className="text-xs font-mono font-bold text-cosmic/70 block uppercase tracking-wider">
+                                            // {t("contact.form.projectType")}
                                         </label>
-                                        <select className="w-full bg-deepSpace/50 border border-white/10 rounded-lg p-3 focus:border-nebula focus:outline-none focus:ring-1 focus:ring-nebula transition-all text-gray-300 appearance-none cursor-pointer pr-10" style={{backgroundImage: "url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2712%27 height=%2712%27 viewBox=%270 0 12 12%27%3E%3Cpath fill=%27%23a0aec0%27 d=%27M6 9L1 4h10z%27/%3E%3C/svg%3E')", backgroundRepeat: 'no-repeat', backgroundPosition: 'right 0.75rem center'}}>
+                                        <select className="w-full bg-deepSpace/80 border border-white/10 rounded-lg p-3 text-white focus:border-cosmic focus:outline-none focus:ring-1 focus:ring-cosmic transition-all duration-300 cursor-pointer pr-10" style={{backgroundImage: "url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2712%27 height=%2712%27 viewBox=%270 0 12 12%27%3E%3Cpath fill=%27%2306b6d4%27 d=%27M6 9L1 4h10z%27/%3E%3C/svg%3E')", backgroundRepeat: 'no-repeat', backgroundPosition: 'right 0.75rem center'}}>
                                             <option>
                                                 {t(
                                                     "contact.form.projectType.web",
@@ -266,13 +266,13 @@ export default function Contact() {
                                     </div>
 
                                     <div className="space-y-2">
-                                        <label className="text-sm text-gray-400">
-                                            {t("contact.form.message")}
+                                        <label className="text-xs font-mono font-bold text-cosmic/70 block uppercase tracking-wider">
+                                            // {t("contact.form.message")}
                                         </label>
                                         <textarea
                                             required
                                             rows={5}
-                                            className="w-full bg-deepSpace/50 border border-white/10 rounded-lg p-3 focus:border-nebula focus:outline-none focus:ring-1 focus:ring-nebula transition-all"
+                                            className="w-full bg-deepSpace/80 border border-white/10 rounded-lg p-3 text-white focus:border-cosmic focus:outline-none focus:ring-1 focus:ring-cosmic transition-all duration-300 placeholder:text-gray-600"
                                             placeholder={t(
                                                 "contact.form.messagePlaceholder",
                                             )}

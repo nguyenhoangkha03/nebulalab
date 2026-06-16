@@ -41,21 +41,21 @@
                 theme: {
                     extend: {
                         colors: {
-                            deepSpace: "#0a0e27",
-                            navy: "#1a1f4f",
+                            deepSpace: "#070a1e",
+                            navy: "#0f1335",
                             nebula: {
-                                light: "#a855f7",
-                                DEFAULT: "#7c3aed",
-                                dark: "#5b21b6",
+                                light: "#f59e0b",
+                                DEFAULT: "#f97316",
+                                dark: "#ea580c",
                             },
                             cosmic: {
-                                light: "#22d3ee",
+                                light: "#38bdf8",
                                 DEFAULT: "#06b6d4",
                                 dark: "#0891b2",
                             },
                             stardust: "#fbbf24",
-                            surface: "rgba(255, 255, 255, 0.05)",
-                            "surface-highlight": "rgba(255, 255, 255, 0.1)",
+                            surface: "rgba(255, 255, 255, 0.03)",
+                            "surface-highlight": "rgba(255, 255, 255, 0.08)",
                         },
                         fontFamily: {
                             display: ["Orbitron", "sans-serif"],
@@ -78,16 +78,16 @@
                             },
                             "spin-reverse": {
                                 from: { transform: "rotate(360deg)" },
-                                to: { transform: "rotate(0deg)" },
+                                "to": { transform: "rotate(0deg)" },
                             },
                             glow: {
                                 "0%": {
                                     boxShadow:
-                                        "0 0 5px #7c3aed, 0 0 10px #7c3aed",
+                                        "0 0 5px #f97316, 0 0 10px #f97316",
                                 },
                                 "100%": {
                                     boxShadow:
-                                        "0 0 20px #7c3aed, 0 0 30px #06b6d4",
+                                        "0 0 20px #f97316, 0 0 30px #06b6d4",
                                 },
                             },
                         },
@@ -97,7 +97,7 @@
         </script>
         <style>
             body {
-                background-color: #0a0e27;
+                background-color: #070a1e;
                 color: #e2e8f0;
                 overflow-x: hidden;
             }
@@ -107,14 +107,14 @@
                 width: 8px;
             }
             ::-webkit-scrollbar-track {
-                background: #0a0e27;
+                background: #070a1e;
             }
             ::-webkit-scrollbar-thumb {
-                background: #1a1f4f;
+                background: #0f1335;
                 border-radius: 4px;
             }
             ::-webkit-scrollbar-thumb:hover {
-                background: #7c3aed;
+                background: #f97316;
             }
 
             /* Cursor Styles */
@@ -149,13 +149,13 @@
             body:hover .cursor-hover {
                 width: 80px;
                 height: 80px;
-                background-color: rgba(124, 58, 237, 0.2);
+                background-color: rgba(249, 115, 22, 0.15);
                 border-color: #06b6d4;
             }
 
             /* Utilities */
             .text-gradient {
-                background: linear-gradient(135deg, #a855f7 0%, #06b6d4 100%);
+                background: linear-gradient(135deg, #06b6d4 0%, #f97316 100%);
                 background-clip: text;
                 -webkit-text-fill-color: transparent;
             }

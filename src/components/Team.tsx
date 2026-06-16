@@ -16,15 +16,30 @@ const TeamCard: React.FC<{ member: typeof TEAM_MEMBERS[0]; index: number }> = ({
       transition={{ delay: index * 0.1 }}
     >
       <GlassCard className="h-full group hover:border-cosmic/50 transition-colors duration-500">
-        <div className="relative mb-6 mx-auto w-32 h-32">
-          {/* Hexagon shape roughly via clip-path */}
-          <div className="absolute inset-0 bg-gradient-to-br from-nebula to-cosmic rounded-full blur opacity-50 group-hover:opacity-100 transition-opacity duration-500"></div>
-          <img 
-            src={member.avatarUrl} 
-            alt={t(member.name as any)}
-            className="relative w-full h-full object-cover rounded-full border-2 border-white/20 group-hover:scale-105 transition-transform duration-500"
-            loading="lazy"
+        <div className="relative mb-6 mx-auto w-32 h-32 group-hover:scale-105 transition-transform duration-500">
+          {/* Hexagon background glow */}
+          <div 
+            className="absolute inset-0 bg-gradient-to-br from-cosmic to-nebula blur opacity-40 group-hover:opacity-80 transition-opacity duration-500"
+            style={{ clipPath: 'polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%)' }}
           />
+          {/* Hexagon border outer */}
+          <div 
+            className="absolute inset-0 bg-gradient-to-br from-cosmic/30 to-nebula/30 p-[2px]"
+            style={{ clipPath: 'polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%)' }}
+          >
+            {/* Hexagon inner container */}
+            <div 
+              className="w-full h-full bg-deepSpace overflow-hidden"
+              style={{ clipPath: 'polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%)' }}
+            >
+              <img 
+                src={member.avatarUrl} 
+                alt={t(member.name as any)}
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                loading="lazy"
+              />
+            </div>
+          </div>
         </div>
         
         <div className="text-center">
@@ -34,7 +49,8 @@ const TeamCard: React.FC<{ member: typeof TEAM_MEMBERS[0]; index: number }> = ({
           
           <div className="flex flex-wrap justify-center gap-2 mb-6">
             {member.skills.map(skill => (
-              <span key={skill} className="px-2 py-1 text-xs bg-white/5 rounded border border-white/10 text-gray-300">
+              <span key={skill} className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs bg-white/5 hover:bg-white/10 rounded-full border border-white/10 hover:border-cosmic/40 text-gray-300 transition-all duration-300">
+                <span className="w-1.5 h-1.5 rounded-full bg-cosmic shadow-[0_0_8px_rgba(6,182,212,0.8)]" />
                 {t(skill as any)}
               </span>
             ))}

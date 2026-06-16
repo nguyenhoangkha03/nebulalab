@@ -19,8 +19,12 @@ const Hero = () => {
                 keywords={t("seo.keywords")}
             />
             {/* Background gradients */}
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-nebula/20 rounded-full blur-[120px]" />
-            <div className="absolute top-1/2 left-1/3 w-[400px] h-[400px] bg-cosmic/10 rounded-full blur-[100px]" />
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-nebula/20 rounded-full blur-[120px] pointer-events-none" />
+            <div className="absolute top-1/2 left-1/3 w-[400px] h-[400px] bg-cosmic/10 rounded-full blur-[100px] pointer-events-none" />
+            
+            {/* Futuristic Grid Overlay */}
+            <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-[size:40px_40px] pointer-events-none -z-10" />
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_20%,#070a1e_80%)] pointer-events-none -z-10" />
 
             <div className="container mx-auto px-6 text-center z-10">
                 <motion.div
@@ -399,8 +403,8 @@ const TechStack = () => {
                 <div className="relative w-full max-w-5xl mx-auto h-[500px] flex items-center justify-center">
                     {/* Core */}
                     <div className="w-24 h-24 bg-gradient-to-r from-nebula to-cosmic rounded-full blur-md absolute animate-pulse-slow"></div>
-                    <div className="w-20 h-20 bg-white rounded-full absolute z-10 flex items-center justify-center shadow-lg">
-                        <span className="font-display font-bold text-deepSpace text-sm">
+                    <div className="w-20 h-20 bg-gradient-to-br from-[#0f172a] to-deepSpace border border-white/20 rounded-full absolute z-10 flex items-center justify-center shadow-[0_0_30px_rgba(6,182,212,0.3)]">
+                        <span className="font-display font-bold text-transparent bg-clip-text bg-gradient-to-r from-cosmic to-nebula text-sm uppercase tracking-wider">
                             {t("home.tech.core")}
                         </span>
                     </div>
@@ -419,7 +423,7 @@ const TechStack = () => {
                         return (
                             <motion.div
                                 key={tech}
-                                className="absolute bg-deepSpace/90 backdrop-blur-sm border border-white/20 px-3 py-2 rounded-xl shadow-[0_0_20px_rgba(6,182,212,0.3)] hover:shadow-[0_0_30px_rgba(124,58,237,0.5)] transition-shadow duration-300 group"
+                                className="absolute bg-deepSpace/90 backdrop-blur-sm border border-white/20 px-3 py-2 rounded-xl shadow-[0_0_20px_rgba(6,182,212,0.2)] hover:shadow-[0_0_30px_rgba(249,115,22,0.5)] transition-shadow duration-300 group"
                                 style={{ x, y }}
                                 animate={{
                                     x: [

@@ -5,7 +5,7 @@ import { Menu, X, Rocket, Github, Twitter, Linkedin, Mail, Languages } from 'luc
 import { NAV_ITEMS } from '../constants';
 import { useLanguage } from '../contexts/LanguageContext';
 
-// --- Particle Star Background ---
+// --- Interactive Constellation Star Background ---
 const StarField: React.FC = () => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
@@ -20,41 +20,125 @@ const StarField: React.FC = () => {
     canvas.width = width;
     canvas.height = height;
 
-    const stars: { x: number; y: number; size: number; speed: number; opacity: number }[] = [];
-    const numStars = 200;
+    interface Star {
+      x: number;
+      y: number;
+      size: number;
+      vx: number;
+      vy: number;
+      opacity: number;
+      twinkleSpeed: number;
+    }
+
+    const stars: Star[] = [];
+    const numStars = 100; // Optimal density for both visual and performance
+    const connectionDistance = 110; // Max distance to draw lines between stars
+    const mouseConnectionDistance = 150; // Max distance from mouse to stars
+
+    // Mouse coordinates
+    let mouse = { x: -9999, y: -9999 };
 
     for (let i = 0; i < numStars; i++) {
       stars.push({
         x: Math.random() * width,
         y: Math.random() * height,
-        size: Math.random() * 2,
-        speed: Math.random() * 0.5 + 0.1,
-        opacity: Math.random(),
+        size: Math.random() * 1.5 + 0.5,
+        vx: (Math.random() - 0.5) * 0.2, // Slow horizontal floating
+        vy: (Math.random() - 0.5) * 0.2, // Slow vertical floating
+        opacity: Math.random() * 0.7 + 0.3,
+        twinkleSpeed: 0.005 + Math.random() * 0.015,
       });
     }
 
+    let animationFrameId: number;
+
     const animate = () => {
       ctx.clearRect(0, 0, width, height);
-      ctx.fillStyle = '#0a0e27'; // clear with base color to avoid trails if transparent
+      ctx.fillStyle = '#070a1e'; // new deepSpace background color
       ctx.fillRect(0, 0, width, height);
 
+      // 1. Move and Twinkle Stars
       stars.forEach((star) => {
-        ctx.fillStyle = `rgba(255, 255, 255, ${star.opacity})`;
+        star.x += star.vx;
+        star.y += star.vy;
+
+        // Wrap around screen boundaries
+        if (star.x < 0) star.x = width;
+        if (star.x > width) star.x = 0;
+        if (star.y < 0) star.y = height;
+        if (star.y > height) star.y = 0;
+
+        // Twinkle effect (sine wave oscillation)
+        star.opacity += star.twinkleSpeed;
+        if (star.opacity > 1 || star.opacity < 0.2) {
+          star.twinkleSpeed = -star.twinkleSpeed;
+        }
+
+        // Draw star particle
+        ctx.fillStyle = `rgba(255, 255, 255, ${Math.abs(star.opacity)})`;
         ctx.beginPath();
         ctx.arc(star.x, star.y, star.size, 0, Math.PI * 2);
         ctx.fill();
-
-        star.y += star.speed;
-        // Reset if out of bounds
-        if (star.y > height) {
-          star.y = 0;
-          star.x = Math.random() * width;
-        }
       });
-      requestAnimationFrame(animate);
+
+      // 2. Draw Constellation lines (Star-to-Star connections)
+      for (let i = 0; i < numStars; i++) {
+        for (let j = i + 1; j < numStars; j++) {
+          const s1 = stars[i];
+          const s2 = stars[j];
+          const dx = s1.x - s2.x;
+          const dy = s1.y - s2.y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+
+          if (dist < connectionDistance) {
+            const alpha = (1 - dist / connectionDistance) * 0.15; // smooth fade-out
+            ctx.strokeStyle = `rgba(6, 182, 212, ${alpha})`; // cosmic blue lines
+            ctx.lineWidth = 0.5;
+            ctx.beginPath();
+            ctx.moveTo(s1.x, s1.y);
+            ctx.lineTo(s2.x, s2.y);
+            ctx.stroke();
+          }
+        }
+      }
+
+      // 3. Draw Mouse-to-Star connections
+      if (mouse.x > 0 && mouse.y > 0) {
+        stars.forEach((star) => {
+          const dx = star.x - mouse.x;
+          const dy = star.y - mouse.y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+
+          if (dist < mouseConnectionDistance) {
+            const alpha = (1 - dist / mouseConnectionDistance) * 0.25;
+            // Draw gradient line from mouse to star (from cosmic/cyan to nebula/orange)
+            const gradient = ctx.createLinearGradient(mouse.x, mouse.y, star.x, star.y);
+            gradient.addColorStop(0, `rgba(249, 115, 22, ${alpha})`); // Orange at mouse
+            gradient.addColorStop(1, `rgba(6, 182, 212, ${alpha})`); // Cyan at star
+            ctx.strokeStyle = gradient;
+            ctx.lineWidth = 0.8;
+            ctx.beginPath();
+            ctx.moveTo(mouse.x, mouse.y);
+            ctx.lineTo(star.x, star.y);
+            ctx.stroke();
+          }
+        });
+      }
+
+      animationFrameId = requestAnimationFrame(animate);
     };
 
     animate();
+
+    const handleMouseMove = (e: MouseEvent) => {
+      mouse.x = e.clientX;
+      mouse.y = e.clientY;
+    };
+
+    const handleMouseLeave = () => {
+      mouse.x = -9999;
+      mouse.y = -9999;
+    };
 
     const handleResize = () => {
       width = window.innerWidth;
@@ -63,11 +147,19 @@ const StarField: React.FC = () => {
       canvas.height = height;
     };
 
+    window.addEventListener('mousemove', handleMouseMove);
+    window.addEventListener('mouseleave', handleMouseLeave);
     window.addEventListener('resize', handleResize);
-    return () => window.removeEventListener('resize', handleResize);
+
+    return () => {
+      cancelAnimationFrame(animationFrameId);
+      window.removeEventListener('mousemove', handleMouseMove);
+      window.removeEventListener('mouseleave', handleMouseLeave);
+      window.removeEventListener('resize', handleResize);
+    };
   }, []);
 
-  return <canvas ref={canvasRef} className="fixed top-0 left-0 w-full h-full -z-10" />;
+  return <canvas ref={canvasRef} className="fixed top-0 left-0 w-full h-full -z-10 pointer-events-none" />;
 };
 
 // --- Custom Cursor ---
